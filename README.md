@@ -1,2 +1,3 @@
-# comercio-online
-trabalho de deapc
+# trabalho deapc
+Diogo Martins e Francisco Teixeira
+Tema: comércio online
